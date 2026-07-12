@@ -1,0 +1,13 @@
+v-fix-one() {
+    ffmpeg -i "$1" -vf "yadif" -c:v libx264 -crf 20 -c:a aac -map_metadata 0 "${1%.*}.mp4"
+}
+fixdates() {
+  exiftool '-DateTimeOriginal<${filename;s/(.{10}).*/$1/}' \
+           '-CreateDate<${filename;s/(.{10}).*/$1/}' \
+           -d '%Y-%m-%d' -overwrite_original "$@"
+}
+fixdates2() {
+  exiftool '-DateTimeOriginal<${filename;s/(\d{4})[- ]?(\d{2})?[- ]?(\d{2})?.*/$1$2$3/}' \
+           '-CreateDate<${filename;s/(\d{4})[- ]?(\d{2})?[- ]?(\d{2})?.*/$1$2$3/}' \
+           -d '%Y%m%d' -overwrite_original "$@"
+}

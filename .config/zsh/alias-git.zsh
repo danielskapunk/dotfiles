@@ -1,3 +1,4 @@
+alias lg='lazygit'
 alias g='git'
 # tool to remove file from history and sensitive data
 alias bfg='java -jar /home/daniel/lapps/bfg-1.14.0.jar'
