@@ -1,3 +1,6 @@
+[$Version]
+update_info=filepicker.upd:filepicker-remove-old-previews-entry,fonts_global.upd:Fonts_Global,fonts_global_toolbar.upd:Fonts_Global_Toolbar,icons_remove_effects.upd:IconsRemoveEffects,kwin.upd:animation-speed,style_widgetstyle_default_breeze.upd:StyleWidgetStyleDefaultBreeze
+
 [ColorEffects:Disabled]
 ChangeSelectionColor=
 Color=56,56,56
@@ -21,13 +24,13 @@ IntensityAmount=0
 IntensityEffect=0
 
 [Colors:Button]
-BackgroundAlternate=30,87,116
+BackgroundAlternate=44,72,94
 BackgroundNormal=41,44,48
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
+DecorationFocus=46,85,115
+DecorationHover=46,85,115
+ForegroundActive=46,85,115
 ForegroundInactive=161,169,177
-ForegroundLink=29,153,243
+ForegroundLink=155,197,239
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
 ForegroundNormal=252,252,252
@@ -37,11 +40,11 @@ ForegroundVisited=155,89,182
 [Colors:Complementary]
 BackgroundAlternate=30,87,116
 BackgroundNormal=32,35,38
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
+DecorationFocus=46,85,115
+DecorationHover=46,85,115
+ForegroundActive=46,85,115
 ForegroundInactive=161,169,177
-ForegroundLink=29,153,243
+ForegroundLink=155,197,239
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
 ForegroundNormal=252,252,252
@@ -51,11 +54,11 @@ ForegroundVisited=155,89,182
 [Colors:Header]
 BackgroundAlternate=32,35,38
 BackgroundNormal=41,44,48
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
+DecorationFocus=46,85,115
+DecorationHover=46,85,115
+ForegroundActive=46,85,115
 ForegroundInactive=161,169,177
-ForegroundLink=29,153,243
+ForegroundLink=155,197,239
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
 ForegroundNormal=252,252,252
@@ -77,27 +80,27 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [Colors:Selection]
-BackgroundAlternate=30,87,116
-BackgroundNormal=61,174,233
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=252,252,252
-ForegroundInactive=161,169,177
-ForegroundLink=253,188,75
+BackgroundAlternate=38,66,87
+BackgroundNormal=38,66,87
+DecorationFocus=46,85,115
+DecorationHover=46,85,115
+ForegroundActive=46,85,115
+ForegroundInactive=255,255,255
+ForegroundLink=34,62,84
 ForegroundNegative=176,55,69
 ForegroundNeutral=198,92,0
-ForegroundNormal=252,252,252
+ForegroundNormal=255,255,255
 ForegroundPositive=23,104,57
 ForegroundVisited=155,89,182
 
 [Colors:Tooltip]
 BackgroundAlternate=32,35,38
 BackgroundNormal=41,44,48
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
+DecorationFocus=46,85,115
+DecorationHover=46,85,115
+ForegroundActive=46,85,115
 ForegroundInactive=161,169,177
-ForegroundLink=29,153,243
+ForegroundLink=155,197,239
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
 ForegroundNormal=252,252,252
@@ -107,11 +110,11 @@ ForegroundVisited=155,89,182
 [Colors:View]
 BackgroundAlternate=29,31,34
 BackgroundNormal=20,22,24
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
+DecorationFocus=46,85,115
+DecorationHover=46,85,115
+ForegroundActive=46,85,115
 ForegroundInactive=161,169,177
-ForegroundLink=29,153,243
+ForegroundLink=155,197,239
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
 ForegroundNormal=252,252,252
@@ -121,11 +124,11 @@ ForegroundVisited=155,89,182
 [Colors:Window]
 BackgroundAlternate=41,44,48
 BackgroundNormal=32,35,38
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
+DecorationFocus=46,85,115
+DecorationHover=46,85,115
+ForegroundActive=46,85,115
 ForegroundInactive=161,169,177
-ForegroundLink=29,153,243
+ForegroundLink=155,197,239
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
 ForegroundNormal=252,252,252
@@ -133,31 +136,63 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [General]
+AccentColor=46,85,115
+BrowserApplication=google-chrome-beta.desktop
+ColorScheme=BreezeDark
 ColorSchemeHash=9d38eb71ded8ff549da26d57d7cbab9164da243a
-TerminalApplication=/usr/bin/ghostty --gtk-single-instance=true
-TerminalService=com.mitchellh.ghostty.desktop
+LastUsedCustomAccentColor=46,85,115
+Name=OrchisDark
+TerminalApplication=alacritty
+TerminalService=Alacritty.desktop
+UseSystemBell=true
+XftHintStyle=hintslight
+XftSubPixel=rgb
+dbfile=/home/daniel/.mozilla/firefox/bfr27ec3.default/places.sqlite
+shadeSortColumn=true
+widgetStyle=Breeze
+
+[Icons]
+Theme=breeze-dark
 
 [KDE]
+ColorScheme=Breeze
 LookAndFeelPackage=org.kde.breezedark.desktop
+ShowDeleteCommand=false
+SingleClick=true
 contrast=4
 frameContrast=0.2
 
 [KFileDialog Settings]
 Allow Expansion=false
 Automatically select filename extension=true
-Breadcrumb Navigation=true
-Decoration position=2
+Breadcrumb Navigation=false
+Decoration position=0
 Show Full Path=false
 Show Inline Previews=true
 Show Preview=false
 Show Speedbar=true
 Show hidden files=false
-Sort by=Name
+Sort by=Date
 Sort directories first=true
 Sort hidden files last=false
 Sort reversed=false
-Speedbar Width=140
-View Style=DetailTree
+Speedbar Width=144
+View Style=Detail
+
+[KScreen]
+ScaleFactor=1.25
+ScreenScaleFactors=eDP-1=1.25;DP-1=1.25;DP-2=1.25;HDMI-1=1.25;
+XwaylandClientsScale=false
+
+[KShortcutsDialog Settings]
+Dialog Size=800,771
+
+[PreviewSettings]
+EnableRemoteFolderThumbnail=false
+MaximumRemoteSize=209715200
+
+[Shortcuts]
+OpenMainMenu=
 
 [WM]
 activeBackground=39,44,49
