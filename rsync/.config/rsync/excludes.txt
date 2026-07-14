@@ -1,0 +1,94 @@
+# Caches
+.cache/
+.thumbnails/
+.codeintel/
+
+# Trash
+.local/share/Trash/
+
+# Package manager caches
+.npm/
+.cargo/registry/
+.cargo/git/
+.gradle/caches/
+
+# Virtual machines / compatibility layers
+.wine/
+.wine-staging/
+
+# Games
+.steam/
+SteamLibrary/
+
+# Development environments
+.nvm/
+.kube/
+.arduino15/
+.meteor/
+.meteor-now/
+
+# AI models (large, re-downloadable)
+.ollama/
+
+# VS Code caches
+.config/Code/Cache/
+.config/Code/CachedData/
+.config/Code/Code Cache/
+.config/Code/GPUCache/
+.config/Code/logs/
+.config/Code/Crashpad/
+.config/Code/User/History/
+
+# Google Chrome caches
+.config/google-chrome/*/Cache/
+.config/google-chrome/*/Code Cache/
+.config/google-chrome/*/GPUCache/
+.config/google-chrome/Default/Service Worker/CacheStorage/
+.config/google-chrome/Default/GrShaderCache/
+.config/google-chrome/Default/GraphiteDawnCache/
+.config/google-chrome/Crash Reports/
+
+.config/chromium/*/Cache/
+.config/chromium/*/Code Cache/
+.config/chromium/*/GPUCache/
+
+.config/BraveSoftware/Brave-Browser/*/Cache/
+.config/BraveSoftware/Brave-Browser/*/Code Cache/
+.config/BraveSoftware/Brave-Browser/*/GPUCache/
+
+
+# Python bytecode caches
+.local/lib/python*/
+__pycache__/
+*.pyc
+*.pyo
+
+# Steam
+.local/share/Steam/
+.steam/
+SteamLibrary/
+
+# Stremio
+.stremio-server/stremio-cache/
+
+# Rust toolchains
+.rustup/
+
+# Node.js dependencies
+node_modules/
+
+.local/share/icons/
+.local/share/pipx/
+tmp/
+
+# flatpak
+.var/app/com.spotify.Client/
+.var/app/com.stremio.Stremio/
+.var/app/com.usebottles.bottles/
+
+apfs-fuse/
+
+#Ruby
+.rvm
+
+.vscode/extensions/

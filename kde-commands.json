@@ -1,0 +1,34 @@
+[
+    {
+        "command": "poweroff",
+        "name": "Shutdown"
+    },
+    {
+        "command": "/home/daniel/dev/bt-moca-connect.sh",
+        "name": "bocinita"
+    },
+    {
+        "command": "bluetoothctl disconnect",
+        "name": "disc bt"
+    },
+    {
+        "command": "krunner",
+        "name": "krunner"
+    },
+    {
+        "command": "/home/daniel/dev/bt-moca-connect.sh",
+        "name": "moca conn"
+    },
+    {
+        "command": "open https:/youtube.com/tv",
+        "name": "open yt tv"
+    },
+    {
+        "command": "flatpak run com.stremio.Stremio",
+        "name": "stremio"
+    },
+    {
+        "command": "",
+        "name": ""
+    }
+]

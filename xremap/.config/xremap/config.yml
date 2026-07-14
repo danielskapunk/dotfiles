@@ -1,0 +1,7 @@
+modmap:
+  - name: Caps test
+    remap:
+      CapsLock:
+        alone: Esc
+        hold: [LeftCtrl, LeftAlt, LeftMeta, LeftShift]
+
