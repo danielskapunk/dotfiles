@@ -152,9 +152,10 @@ shadeSortColumn=true
 widgetStyle=Breeze
 
 [Icons]
-Theme=breeze-dark
+Theme=Tela-blue
 
 [KDE]
+AnimationDurationFactor=0.75
 ColorScheme=Breeze
 LookAndFeelPackage=org.kde.breezedark.desktop
 ShowDeleteCommand=false

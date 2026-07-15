@@ -392,9 +392,6 @@ ShadeHoverInterval=250
 TitlebarDoubleClickCommand=Maximize
 WindowSnapZone=15
 
-[Xwayland]
-Scale=1.75
-
 [org.kde.kdecoration2]
 BorderSize=Tiny
 BorderSizeAuto=false
