@@ -1,0 +1,11 @@
+[Unit]
+Description=Google Drive Mount
+
+[Service]
+ExecStart=/usr/bin/rclone mount gdrive: %h/gdrive \
+    --vfs-cache-mode full \
+    --drive-export-formats desktop
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
