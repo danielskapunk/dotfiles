@@ -1,0 +1,9 @@
+[Unit]
+Description=kiot iot mqtt service
+
+[Service]
+ExecStart=kiot
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
