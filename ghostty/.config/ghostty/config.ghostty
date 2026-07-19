@@ -61,6 +61,8 @@ adjust-cell-height = 0
 adjust-cell-width = 0
 
 keybind = ctrl+enter=unbind
+keybind = ctrl+backspace=text:\x17
+#keybind = ctrl+backspace=text:\x17
 
 shell-integration-features = ssh-env,ssh-terminfo
 
