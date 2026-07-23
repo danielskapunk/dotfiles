@@ -152,7 +152,7 @@ shadeSortColumn=true
 widgetStyle=Breeze
 
 [Icons]
-Theme=Tela-blue
+Theme=breeze-dark
 
 [KDE]
 AnimationDurationFactor=0.75

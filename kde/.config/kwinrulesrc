@@ -1,0 +1,26 @@
+[832df3cd-e5ff-42dc-baaa-9e0208a6d7e8]
+Description=zen on desk1
+desktops=651200cd-a79a-4b98-8203-cf1b05cbfda3
+desktopsrule=3
+position=0,0
+positionrule=3
+title=window property kde rules - Google Search — Zen Browser
+types=1
+wmclass=\sapp.zen_browser.zen
+wmclasscomplete=true
+wmclassmatch=1
+
+[General]
+count=2
+rules=832df3cd-e5ff-42dc-baaa-9e0208a6d7e8,e1ff91a5-80fc-4ebc-a163-9f9f802718da
+
+[e1ff91a5-80fc-4ebc-a163-9f9f802718da]
+Description=Window settings for com.stremio.Stremio
+desktops=fbfa40b6-2233-4704-9590-c75dda8ed371
+desktopsrule=3
+position=0,0
+positionrule=3
+title=Stremio
+wmclass=\scom.stremio.Stremio
+wmclasscomplete=true
+wmclassmatch=1
