@@ -516,8 +516,6 @@ _launch=Meta+E\tMeta+Shift+E\tMeta+Ctrl+Alt+Shift+E
 _launch=Meta+Ctrl+Alt+Shift+Space
 
 [services][org.kde.spectacle.desktop]
-CurrentMonitorScreenShot=none
-OpenWithoutScreenshot=none
 _launch=Print
 
 [services][org.kde.touchpadshortcuts.desktop]
