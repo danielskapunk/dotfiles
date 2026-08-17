@@ -1,8 +1,4 @@
 #source ~/data/linuxapps/zsnaps/zsh-snap/znap.zsh
-export API_BASE_URL="https://api.groq.com/openai/v1"
-export DEFAULT_MODEL="qwen/qwen3-32b"
-export OPENAI_API_KEY="***REMOVED***"
-
 export PATH="$HOME/.cargo/bin:$PATH"
 
 if [[ -r "$HOME/.config/zsh/vars.zsh" ]];
