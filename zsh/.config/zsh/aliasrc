@@ -1,4 +1,5 @@
 #alias php=/usr/bin/php7.4
+alias oc='systemd-inhibit --what=idle:sleep --who="OpenCode" --why="OpenCode running" opencode'
 # new alacrity window on path
 alias aw='alacritty --working-directory=$(pwd) & disown'
 # ssh alias

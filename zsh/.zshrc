@@ -73,6 +73,9 @@ source <(fzf --zsh)
 # Autosuggestions
 source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 
+# fzf-tab
+source /home/daniel/apps/fzf-tab/fzf-tab.plugin.zsh
+
 #[ -f "$PWRL10_DIR/powerlevel10k.zsh-theme" ] && source "$PWRL10_DIR/powerlevel10k.zsh-theme"
 #znap source marlonrichert/zsh-autocomplete
 
