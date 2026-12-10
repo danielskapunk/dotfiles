@@ -69,3 +69,7 @@ shell-integration-features = ssh-env,ssh-terminfo
 window-decoration = server
 
 confirm-close-surface = false
+
+mouse-scroll-multiplier = precision:1,discrete:1
+keybind = ctrl+shift+c=copy_to_clipboard:plain
+copy-on-select = clipboard

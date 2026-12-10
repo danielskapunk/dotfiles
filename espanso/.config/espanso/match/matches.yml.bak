@@ -1,0 +1,93 @@
+matches:
+  # Email personal
+  - trigger: "..mail"
+    replace: "daniel.skapunk@gmail.com"
+
+  # Email Curioso Circo
+  - trigger: "..ccmail"
+    replace: "daniel@curiosocirco.com"
+
+  # WhatsApp
+  - trigger: "..whats"
+    replace: "Me puedes mandar un whats para enviarte la info por ahí?\n9991797766"
+
+  # Dinámicos en Tela y Cuerda
+  - trigger: "..dinamicos"
+    replace: |
+      *Dinámicos en Tela y Cuerda*
+      🤸🏼‍♂️ ig: @asomesce
+      🗓️ *Fechas*
+      18 abr 2-5pm
+      19 abril 3-6pm
+
+      📍 Curioso Circo
+      💰 $1,800
+      🎉 Preventa: $1,500 hasta el 6 abril
+      🙀 $1300 primer inscrito
+
+      Requisitos:
+      - Inversión con brazos estirados
+      - Nociones básicas para subir y bajar la tela/cuerda
+
+      Edad mínima: 12 años
+
+  # Cotización rig poleas teatro
+  - trigger: "..rig-poleas-teatro"
+    replace: |
+      *Cotización*
+      1 punto con sistema de poleas para subir y bajar en teatro Daniel Ayala
+
+      - $1,600 instalación 2h
+      - 4 horas 1 persona (2h ensayo 2h evento) de operación del sistema de poleas $800
+      - transporte $400
+      Total: 2,800
+
+  # Clases
+  - trigger: "..clases"
+    replace: |
+      🎪 *CLASES*
+
+      *Aéreos*
+      - martes y jueves 6-730pm (tela o trapecio o aro) multinivel
+      - martes y jueves 8-9:30pm (tela o trapecio o aro) multinivel
+      - lunes y miércoles 830-10pm (tela y aro multinivel)
+      - lunes y miércoles 7:00-8:30pm (tela, aro principiantes)
+
+      🎪 *Flexibilidad / Stretch*
+      - miércoles 530-7pm multinivel
+
+      🤸🏼‍♀️ *Acroyoga*
+      - martes 800pm
+      - miércoles y viernes 730pm
+
+      🎪 *Entrenamiento libre*
+      No hay reservación, es venir y ocupar el espacio disponible.
+      - Lunes a viernes 5 a 9pm
+
+  # Precios clases
+  - trigger: "..precios-clases"
+    replace: |
+      *PRECIOS*
+      *Mensualidad*
+      $750 x 2 clases semanales.
+      $400 x 1 clase semanal
+
+      *Otros*
+      $120 clase suelta (sujeta a cupo)
+      $600 clase particular (Max 2 pers)
+      Y el entrenamiento libre está en $40
+
+  # Saludo
+  - trigger: "..hola"
+    replace: "Hola! Soy Daniel de Curioso Circo"
+
+  # Preguntar nombre
+  - trigger: "..cual"
+    replace: "cual es tu nombre?"
+
+  # Acuerdo de usuario
+  - trigger: "..acuerdo-usuario"
+    replace: |
+      *Acuerdo de Usuario*
+      Cuando puedas necesito que leas bien y llenes esto 😊:
+      https://curiosocirco.page.link/acuerdo

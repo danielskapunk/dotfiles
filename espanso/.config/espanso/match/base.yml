@@ -1,0 +1,111 @@
+# espanso match file
+
+# For a complete introduction, visit the official docs at: https://espanso.org/docs/
+
+# You can use this file to define the base matches (aka snippets)
+# that will be available in every application when using espanso.
+
+# Matches are substitution rules: when you type the "trigger" string
+# it gets replaced by the "replace" string.
+matches:
+  ##TMP matches
+  - trigger: ":qv"
+    replace: "este sábado tenemos variete, quieres venir?"
+  - trigger: ":qqv"
+    replace: "este sábado tenemos variete, quieren venir?"
+  - trigger: ":spr"
+    replace: "solo para recordarte de los boletos, aun quedan 25, pero a veces vuelan 😅"
+  - trigger: ":v1"
+    replace: "el sabado tenemos variete (sab 29), avísame si quieres boletos 😊"
+  - trigger: ":pi"
+    image_path: "/home/daniel/Desktop/pint.png"
+
+  - trigger: ":seg"
+    replace: "en Curioso Circo seguimos con las clases de danza aérea, trapecio, tela, aro, acroyoga y handstand, por si te interesa que te mande los horarios ☺️"
+  - trigger: ":pva"
+    replace: "*Precios Variete*\n$100 general\n$80 menores de 7 años\nmenores de 3 años no pagan"
+  - trigger: ":vie"
+    replace: "HOME 02.08.23 vienes?\n"
+    force_clipboard: true
+  # Simple text replacement
+  - trigger: ":wa"
+    replace: "https://api.whatsapp.com/send/?phone={{clipboard}}"
+    vars:
+      - name: "clipboard"
+        type: "clipboard"
+
+  - trigger: ":wa" 
+    replace: "https://api.whatsapp.com/send/?phone={{formwa.number}}"
+    vars:
+      - name: "formwa"
+        type: form
+        params:
+          layout: "whats number: [[number]]"
+
+  - trigger: ":sso"
+    replace: "soy Daniel de Curioso Circo!\nte tengo anotado en la lista de contactos\n\n*Este sábado tenemos show* 🎪\n\ntambién seguimos con las clases de danza aérea, acroyoga, malabares y handstand\n\nSi no quieres recibir más invitaciones puedo borrarte de la lista 😉 o seguirnos en IG https://www.instagram.com/curioso.circo/"
+
+  - trigger: ":ssa"
+    replace: "soy Daniel de Curioso Circo!\nte tengo anotada en la lista de contactos\n\n*Este sábado tenemos show* 🎪\n\ntambién seguimos con las clases de danza aérea, acroyoga, malabares y handstand\n\nSi no quieres recibir más invitaciones puedo borrarte de la lista 😉 o seguirnos en IG https://www.instagram.com/curioso.circo/"
+  
+  - trigger: ":soy"
+    replace: "soy Daniel de Curioso Circo"
+  
+  - trigger: ":nom"
+    replace: "cual es tu nombre?"
+
+  - trigger: ":review"
+    replace: "si nos puedes seguir en insta o dejar un review en Google nos ayudaría mucho ☺️\nhttps://g.page/r/CcMG95FfzJhtEB0/review\nhttps://www.instagram.com/curioso.circo/"
+
+  - trigger: ":igc"
+    replace: "https://www.instagram.com/curioso.circo/"
+
+  - trigger: ":quitar"
+    replace: "si quieres puedo quitarte de la lista de interesados en recibir info 😉"
+
+  - trigger: ":info"
+    replace: "seguimos con las clases de danza aérea, trapecio, tela, aro, acroyoga y handstand, por si te interesa que te mande los horarios actualizados ☺️"
+
+  - trigger: ":entrenamiento"
+    replace: "entrenamiento libre es venir a entrenar por tu cuenta, puedes usar los colchones y aparatos, pero no es clase"
+  
+  - trigger: ":tod"
+    replace: "{{mytime}}"
+    vars:
+      - name: mytime
+        type: date
+        params:
+          format: "%d%b-"
+  - regex: ":nd(?P<ndays>[0-9][0-9])"
+    replace: "{{result}}"
+    vars:
+      - name: result
+        type: shell
+        params:
+          cmd: "~/dev/getDate.sh $ESPANSO_NDAYS"
+
+  
+
+  # NOTE: espanso uses YAML to define matches, so pay attention to the indentation!
+
+  # But matches can also be dynamic:
+
+  # Print the current date
+  - trigger: ":date"
+    replace: "{{mydate}}"
+    vars:
+      - name: mydate
+        type: date
+        params:
+          format: "%d.%m.%y"
+
+  # Print the output of a shell command
+  - trigger: ":shell"
+    replace: "{{output}}"
+    vars:
+      - name: output
+        type: shell
+        params:
+          cmd: "echo 'Hello from your shell'"
+
+  # And much more! For more information, visit the docs: https://espanso.org/docs/
