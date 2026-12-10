@@ -34,6 +34,11 @@ TabBoxAlternative=false
 Height=400
 Width=400
 
+[Effect-diminactive]
+DimDesktop=true
+DimPanels=true
+Strength=30
+
 [Effect-magnifier]
 Height=400
 Width=400
@@ -123,9 +128,12 @@ enableSpiralLayout=false
 enableSpreadLayout=false
 enableStairLayout=false
 enableThreeColumnLayout=false
-ignoreClass=krunner,yakuake,spectacle,kded5,xwaylandvideobridge
+ignoreClass=krunner,yakuake,spectacle,kded5,xwaylandvideobridge,espanso
 layoutPerActivity=false
 newWindowAsMaster=true
+srfExceededToScreen=true
+srfExceededToVDesktop=true
+tileLayoutCapacity=3
 
 [Script-polonium]
 Borders=3

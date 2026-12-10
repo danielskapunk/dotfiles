@@ -137,17 +137,16 @@ ForegroundVisited=155,89,182
 
 [General]
 AccentColor=46,85,115
-BrowserApplication=google-chrome-beta.desktop
-ColorScheme=BreezeDark
-ColorSchemeHash=9d38eb71ded8ff549da26d57d7cbab9164da243a
+BrowserApplication=app.zen_browser.zen.desktop
+ColorSchemeHash=27363f5706202c1c8261fbda7381ddaab8ad48f3
 LastUsedCustomAccentColor=46,85,115
 Name=OrchisDark
-TerminalApplication=alacritty
-TerminalService=Alacritty.desktop
+TerminalApplication=env GDK_BACKEND=x11 /usr/bin/ghostty --gtk-single-instance=true
+TerminalService=com.mitchellh.ghostty.desktop
 UseSystemBell=true
 XftHintStyle=hintslight
 XftSubPixel=rgb
-dbfile=/home/daniel/.mozilla/firefox/bfr27ec3.default/places.sqlite
+dbfile=/home/daniel/.var/app/app.zen_browser.zen/.zen/profile.daniel/places.sqlite
 shadeSortColumn=true
 widgetStyle=Breeze
 

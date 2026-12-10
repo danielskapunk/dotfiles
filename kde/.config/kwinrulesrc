@@ -6,13 +6,12 @@ position=0,0
 positionrule=3
 title=window property kde rules - Google Search — Zen Browser
 types=1
-wmclass=\sapp.zen_browser.zen
+wmclass=zen zen
 wmclasscomplete=true
 wmclassmatch=1
 
 [General]
-count=2
-rules=832df3cd-e5ff-42dc-baaa-9e0208a6d7e8,e1ff91a5-80fc-4ebc-a163-9f9f802718da
+Order=832df3cd-e5ff-42dc-baaa-9e0208a6d7e8,e1ff91a5-80fc-4ebc-a163-9f9f802718da
 
 [e1ff91a5-80fc-4ebc-a163-9f9f802718da]
 Description=Window settings for com.stremio.Stremio

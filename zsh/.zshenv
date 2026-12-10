@@ -4,7 +4,7 @@ export XDG_DATA_DIRS=/home/daniel/.local/share:/snap/bin:/usr/share/applications
 export PATH=$PATH:/usr/local/go/bin # add go to path
 export PATH=$PATH:/home/daniel/.local/share/applications #add local apps
 export PATH=$PATH:/usr/lib/python3/dist-packages # add python packages to path
-export GOPATH=/home/daniel/goi
+export GOPATH=/home/daniel/go
 export XDG_CACHE_HOME=/home/daniel/.cache
 # add snaps bin to path
 export PATH="$PATH:/snap/bin"
